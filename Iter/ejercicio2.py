@@ -9,4 +9,4 @@ class Imapares:
 if __name__ == "__main__":
     print("los numeros impares del 1 al 20 son:")
     for impar in Imapares():
-        primt(impar)
+        print(impar)

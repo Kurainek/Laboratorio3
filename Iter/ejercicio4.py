@@ -19,5 +19,5 @@ class mayúsculas:
 if __name__ == "__main__":
     cadenas = ["hola", "mundo", "esto", "es", "un", "iterador"]
     print("cadenas en mayusculas:")
-    for palabra in mayusculas(cadenas):
+    for palabra in mayúsculas(cadenas):
         print(palabra)    
